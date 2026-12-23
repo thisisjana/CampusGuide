@@ -23,21 +23,6 @@ An interactive campus navigation and information web application designed to hel
 - React-Leaflet – Integrating Leaflet with React
 - OpenStreetMap – Map data and background
 
-## Project Structure
-
-CampusGuide/
-├── public/
-├── src/
-│   ├── components/
-│   ├── data/
-│   ├── App.jsx
-│   ├── main.jsx
-│   └── app.css
-├── index.html
-├── package.json
-├── .gitignore
-└── README.md
-
 ## Project Scope
 
 - **Initial deployment:** SRM Institute of Science and Technology, Kattankulathur
